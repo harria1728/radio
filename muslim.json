@@ -5,6 +5,59 @@
     "icon": "icons/radio_rodja_756_am.jpg",
     "city": "Indonesia"
   },
+   {
+    "name": "Radio Latanza",
+    "streamUrl": "https://ssg.streamingmurah.com:9300/;",
+    "icon": "icons/default15.jpg",
+    "city": "Indonesia"
+  },
+  {
+    "name": "اذاعة القرآن الكريم",
+    "streamUrl": "http://stream.radiojar.com/0tpy1h0kxtzuv",
+    "icon": "icons/default52.jpg",
+    "city": "Indonesia"
+  },
+    "name": "100,8 Insania FM Makassar",
+    "streamUrl": "https://stream-sg1.galuhmedia.co.id/listen/insaniamakassar/1008makassar",
+    "icon": "icons/100_8_insania_fm_makassar.jpg",
+    "city": "Indonesia"
+  },
+    {
+    "name": "Al-Faruq Purwokerto Banyumas <24kb aac+>",
+    "streamUrl": "http://alfaruq.radioislam.my.id:12000/",
+    "icon": "icons/al_faruq_purwokerto_banyumas_24kb_aac.jpg",
+    "city": "purwokerto"
+  },
+    {
+    "name": "HANG 106FM",
+    "streamUrl": "http://185.47.62.52:8000/listen.mp3",
+    "icon": "icons/default21.jpg",
+    "city": "Indonesia"
+  },
+  {
+    "name": "Radio Tarbiyah Sunnah",
+    "streamUrl": "https://radioislamindonesia.com/tarbiyah.mp3?_=1",
+    "icon": "icons/radio_tarbiyah_sunnah.jpg",
+    "city": "Indonesia"
+  },
+    {
+    "name": "Trendakwah Purwakarta",
+    "streamUrl": "https://ars.mitradio.com:8090/radio.mp3",
+    "icon": "icons/a51.jpg",
+    "city": "Indonesia"
+  },
+  {
+    "name": "Radio Suara Al-Iman 846 AM",
+    "streamUrl": "https://radioislamindonesia.com/aliman.mp3?_=1",
+    "icon": "icons/a234.jpg",
+    "city": "Indonesia"
+  },
+  {
+    "name": "Madinah FM",
+    "streamUrl": "https://a7.siar.us/listen/madinafm/mp3",
+    "icon": "icons/a239.jpg",
+    "city": "Indonesia"
+  },
   {
     "name": "Poliyama Top FM - Kota Gorontalo 104.2 FM",
     "streamUrl": "https://live4.rs3fm.com:8001/poliyama",
