@@ -1,0 +1,410 @@
+[
+  {
+    "name": "LOVE 972 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac",
+    "icon": "icons/love_972.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "YES 933 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac",
+    "icon": "icons/yes_933_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "UFM 100.3 Radio - Toa Payoh",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac",
+    "icon": "icons/default80.webp",
+    "city": "Toa Payoh"
+  },
+  {
+    "name": "CAPITAL 958 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac",
+    "icon": "icons/capital_958.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Love 972 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aac",
+    "icon": "icons/love_972_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "WARNA 942 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac",
+    "icon": "icons/warna_942.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CNA 938 Live Singapore - Malaysia",
+    "streamUrl": "http://19183.live.streamtheworld.com/938NOW_PREM_SC",
+    "icon": "icons/cna_938_live_singapore.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "SPH 963 Radio - Toa Payoh",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac",
+    "icon": "icons/default113.webp",
+    "city": "Toa Payoh"
+  },
+  {
+    "name": "Jia 883 Radio - Bukit Timah",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac",
+    "icon": "icons/default72.webp",
+    "city": "Bukit Timah"
+  },
+  {
+    "name": "987FM - Singapore",
+    "streamUrl": "https://22393.live.streamtheworld.com/987FM_PREM.aac",
+    "icon": "icons/987fm.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Capital 958 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FMAAC.aac",
+    "icon": "icons/capital_958_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "GOLD 905 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905_PREM.aac",
+    "icon": "icons/gold_905.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "UFM 1003 (MP3) - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC",
+    "icon": "icons/default106.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Channel News Asia TV - Singapore",
+    "streamUrl": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
+    "icon": "icons/channel_news_asia_tv.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "YES 933 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac",
+    "icon": "icons/yes_933.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "987 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/987FM_PREM.aac",
+    "icon": "icons/987.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CLASS 95 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac",
+    "icon": "icons/class_95.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "OLI 968 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac",
+    "icon": "icons/oli_968.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Singapore Chinese POP YES FM 933 - Malaysia",
+    "streamUrl": "https://22893.live.streamtheworld.com/YES933_SC?dist=radiosingapore",
+    "icon": "icons/default85.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "88.3JIA Cantopop - Best of All Time Cantonese Song - Malaysia",
+    "streamUrl": "https://22253.live.streamtheworld.com/HARRYS_S02.mp3",
+    "icon": "icons/88_3jia_cantopop_best_of_all_time_cantonese_song.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "One FM 91.3 - Malaysia",
+    "streamUrl": "https://28093.live.streamtheworld.com/ONE_FM_913AAC_SC",
+    "icon": "icons/one_fm_91_3.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Bisme Islamic Radio - Singapore",
+    "streamUrl": "https://stream.rcs.revma.com/pcr8x50uty8uv",
+    "icon": "icons/bisme_islamic_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Class 95 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95AAC.aac",
+    "icon": "icons/class_95_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Oli 968 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac",
+    "icon": "icons/oli_968_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "XRadio - Singapore",
+    "streamUrl": "https://azura.xradio.zone/listen/xradio/radio.mp3",
+    "icon": "icons/xradio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Gold 905 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905AAC.aac",
+    "icon": "icons/gold_905_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Power 98 Love Songs - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS.mp3",
+    "icon": "icons/default107.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "973FM Blasts That Last - Malaysia",
+    "streamUrl": "http://c16.radioboss.fm:8115/autodj",
+    "icon": "icons/973fm_blasts_that_last.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CNA 938 - Malaysia",
+    "streamUrl": "https://22893.live.streamtheworld.com/938NOW_SC",
+    "icon": "icons/cna_938.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CNA938 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac",
+    "icon": "icons/cna938.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "GOLD 905 - Malaysia",
+    "streamUrl": "https://22403.live.streamtheworld.com/GOLD905_SC",
+    "icon": "icons/gold_905.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "LOVE 972 - Malaysia",
+    "streamUrl": "https://28333.live.streamtheworld.com/LOVE972FM_PREM.aac",
+    "icon": "icons/love_972.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ONE FM - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/one_FM_913AAC.aac?dist=radiosingaporeapp",
+    "icon": "icons/default86.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Ufm 1003 - Malaysia",
+    "streamUrl": "http://28093.live.streamtheworld.com/UFM_1003AAC.aac",
+    "icon": "icons/default112.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "XRadio: The Worldwide Superstation - Malaysia",
+    "streamUrl": "http://xradio.zone:9420/stream.mp3",
+    "icon": "icons/xradio_the_worldwide_superstation.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Yes 933 - Malaysia",
+    "streamUrl": "https://28393.live.streamtheworld.com/YES933_PREM.aac",
+    "icon": "icons/yes_933.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "938 Now Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/938NOWAAC.aac",
+    "icon": "icons/938_now_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "AXR Singapore - Malaysia",
+    "streamUrl": "http://singaporestream.axr.online/",
+    "icon": "icons/default90.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Symphony 924 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924_PREM.aac",
+    "icon": "icons/symphony_924.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Symphony 924 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924AAC.aac",
+    "icon": "icons/symphony_924_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Warna - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac",
+    "icon": "icons/default87.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Yes 933 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC_SC",
+    "icon": "icons/yes_933.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Barakath Radio - Singapore",
+    "streamUrl": "https://stream.rcs.revma.com/cy0s94xf268uv",
+    "icon": "icons/barakath_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "kiss92 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC",
+    "icon": "icons/default74.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Money 893 Radio - Toa Payoh",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac",
+    "icon": "icons/default95.webp",
+    "city": "Toa Payoh"
+  },
+  {
+    "name": "UFM100.3 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac",
+    "icon": "icons/default116.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Yes 933 - Malaysia",
+    "streamUrl": "http://28453.live.streamtheworld.com/YES933AAC.aac",
+    "icon": "icons/yes_933.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "973FM: Blasts That Last radio - Malaysia",
+    "streamUrl": "https://c16.radioboss.fm:18115/stream?icecast",
+    "icon": "icons/default99.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "987 - Malaysia",
+    "streamUrl": "https://14033.live.streamtheworld.com/987FM_SC",
+    "icon": "icons/987.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Champion Internet Christian Radio - Malaysia",
+    "streamUrl": "https://icy.cloudrad.io/932980dd",
+    "icon": "icons/champion_internet_christian_radio.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "indiego - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac",
+    "icon": "icons/indiego.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Money FM 89.3 - Malaysia",
+    "streamUrl": "https://22243.live.streamtheworld.com/MONEY_893AAC.aac?dist=sphradio-web&gdpr=0&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=f94bbefc-acee-4c13-ed7b-9accdb44b7a2",
+    "icon": "icons/money_fm_89_3.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Ria 897 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC.aac",
+    "icon": "icons/ria_897_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "AXR Manila - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3",
+    "icon": "icons/default85.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "AXR Singapore - Malaysia",
+    "streamUrl": "http://22273.live.streamtheworld.com/AXR_SINGAPORE_SC",
+    "icon": "icons/default106.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Bible Witness Web Radio - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3179571_SC",
+    "icon": "icons/default82.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Beam FM - Malaysia",
+    "streamUrl": "https://beamfm.streeemer.com/listen/beam_fm/radio.aac",
+    "icon": "icons/beam_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Love 972 - Malaysia",
+    "streamUrl": "http://22903.live.streamtheworld.com/LOVE972FMAAC.aac",
+    "icon": "icons/love_972.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Mediacorp 987 Radio - Singapore",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac",
+    "icon": "icons/mediacorp_987_radio.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Neon Current - Malaysia",
+    "streamUrl": "https://stream.neoncurrent.dev/radio.mp3",
+    "icon": "icons/neon_current.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ONE FM 91.3 SPH AAC - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac",
+    "icon": "icons/default100.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Masti 24x7 - Singapore",
+    "streamUrl": "https://d1xx1qndjrmnw2.cloudfront.net/radiosgmasti.m3u8",
+    "icon": "icons/radio_masti_24x7.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Radio Melody with Brother Bjorn - Malaysia",
+    "streamUrl": "http://ssl.geckohost.nz:9191/autodj",
+    "icon": "icons/radio_melody_with_brother_bjorn.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "RIA 897 - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FM_PREM.aac",
+    "icon": "icons/ria_897.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "RIA 897 - Malaysia",
+    "streamUrl": "https://22393.live.streamtheworld.com/RIA897FM_SC",
+    "icon": "icons/ria_897.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Warna 94.2 fm - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac",
+    "icon": "icons/default103.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "XRadio: The Worldwide Superstation - Singapore",
+    "streamUrl": "http://xradio.zone:9420/stream",
+    "icon": "icons/xradio_the_worldwide_superstation.webp",
+    "city": "Singapore"
+  },
+  {
+    "name": "Radio Melody with Brother Bjorn - Malaysia",
+    "streamUrl": "https://ssl.geckohost.nz/proxy/bjorn?mp=/stream&1703130377563",
+    "icon": "icons/radio_melody_with_brother_bjorn.webp",
+    "city": "Malaysia"
+  }
+]

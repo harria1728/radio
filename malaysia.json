@@ -1,0 +1,590 @@
+[
+  {
+    "name": "Slow Rock 90' - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/hiut6cwfoneuv",
+    "icon": "icons/slow_rock_90.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Sinar FM - Kuala Lumpur",
+    "streamUrl": "https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8",
+    "icon": "icons/sinar_fm.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "Jazz Lounge - Malaysia",
+    "streamUrl": "http://eu8.fastcast4u.com:5068/;",
+    "icon": "icons/default101.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "988 FM - Kuala Lumpur",
+    "streamUrl": "https://28103.live.streamtheworld.com/988_FMAAC.aac",
+    "icon": "icons/988_fm.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "HITZ | Malaysia's #1 Hit Music Station - All the hitz, all the time! - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/488kt4sbv4uvv",
+    "icon": "icons/default100.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Melody FM - Kuala Lumpur",
+    "streamUrl": "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
+    "icon": "icons/default107.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "AFO Radio Chinese - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/7x3gv2y4bshvv",
+    "icon": "icons/afo_radio_chinese.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Eight无限 FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/qp0xrd9mtd3vv",
+    "icon": "icons/eight_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Klasik FM 101,1 MHz - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3",
+    "icon": "icons/default93.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "MY FM - Kuala Lumpur",
+    "streamUrl": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
+    "icon": "icons/default95.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "Suria FM - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3",
+    "icon": "icons/suria_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ai fm - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC",
+    "icon": "icons/ai_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Hot FM Malaysia - Kuala Lumpur",
+    "streamUrl": "https://stream.rcs.revma.com/drakdf8mtd3vv/hls.m3u8",
+    "icon": "icons/default115.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "Nasional FM 88,5 MHz - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3",
+    "icon": "icons/default107.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "BIGCOWFM大牛网络电台 | 马来西亚中文网络电台 - Malaysia",
+    "streamUrl": "https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3",
+    "icon": "icons/bigcowfm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "REDfm - Sarawak",
+    "streamUrl": "https://22273.live.streamtheworld.com/RED_FMAAC.aac",
+    "icon": "icons/default75.webp",
+    "city": "Sarawak"
+  },
+  {
+    "name": "DJ DUGEM - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/ooaqxeogpfdvv",
+    "icon": "icons/dj_dugem.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "LITE FM Malaysia - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/bn4ex8sbv4uvv",
+    "icon": "icons/lite_fm_malaysia.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Kelantan FM - Kelantan",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac",
+    "icon": "icons/kelantan_fm.webp",
+    "city": "Kelantan"
+  },
+  {
+    "name": "Fly FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/q17aka9mtd3vv",
+    "icon": "icons/fly_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "goXuan - Malaysia",
+    "streamUrl": "https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8?rj-ttl=5&rj-tok=AAABkBoH3fsAEu93wxYlLEnxBQ",
+    "icon": "icons/goxuan.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "MIX FM Malaysia - Kuala Lumpur",
+    "streamUrl": "https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8",
+    "icon": "icons/default104.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "India Beat - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/hrcdg9ubv4uvv/hls.m3u8",
+    "icon": "icons/india_beat.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Terengganu FM - terengganu",
+    "streamUrl": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
+    "icon": "icons/terengganu_fm.webp",
+    "city": "terengganu"
+  },
+  {
+    "name": "WAI FM IBAN - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3",
+    "icon": "icons/wai_fm_iban.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ERA FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/gs7xxfmbv4uvv",
+    "icon": "icons/era_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Gegar Musik FM - Malaysia",
+    "streamUrl": "http://167.114.131.90:5316/stream/1/",
+    "icon": "icons/gegar_musik_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Red FM - sarawak",
+    "streamUrl": "https://22253.live.streamtheworld.com/RED_FMAAC.aac",
+    "icon": "icons/red_fm.webp",
+    "city": "sarawak"
+  },
+  {
+    "name": "BFM 89.9 - Selangor",
+    "streamUrl": "https://22253.live.streamtheworld.com/BFM_SC",
+    "icon": "icons/default91.webp",
+    "city": "Selangor"
+  },
+  {
+    "name": "Gemersik FM - Malaysia",
+    "streamUrl": "http://gemersikfm.iradio.work:8000/;",
+    "icon": "icons/gemersik_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "THR Gegar - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/5k0z5ssbv4uvv",
+    "icon": "icons/thr_gegar.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Wheelerz Net Radio - Malaysia",
+    "streamUrl": "http://167.114.131.90:5448/stream/",
+    "icon": "icons/wheelerz_net_radio.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CITYPlus FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/9ykdmcawe1bwv",
+    "icon": "icons/default86.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "FFM - Kuala Lumpur",
+    "streamUrl": "http://167.114.131.90:5968/ffm",
+    "icon": "icons/ffm.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "GeGar Muzik FM - Malaysia",
+    "streamUrl": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
+    "icon": "icons/gegar_muzik_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "IKIMfm - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8",
+    "icon": "icons/ikimfm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "LTFM Radio - Kuala Lumpur",
+    "streamUrl": "http://live.ltfmonline.com:8000/stream",
+    "icon": "icons/default102.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "Radio Rosak - Malaysia",
+    "streamUrl": "https://radiorosak.radioca.st/stream",
+    "icon": "icons/default96.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Repair Segala - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/0245ew03ekhvv",
+    "icon": "icons/default101.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ALL FM [91.9] - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/srrbpsu3tbdvv",
+    "icon": "icons/all_fm_91_9.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "LTR FM Radio Music - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/p1ddt1trwchvv",
+    "icon": "icons/ltr_fm_radio_music.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "MACCFM.my - Malaysia",
+    "streamUrl": "https://listen.radioking.com/radio/560261/stream/619850",
+    "icon": "icons/maccfm_my.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio MPSepang - Malaysia",
+    "streamUrl": "https://listen.radioking.com/radio/668203/stream/732199",
+    "icon": "icons/radio_mpsepang.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Sabah FM - Sabah",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac",
+    "icon": "icons/default73.webp",
+    "city": "Sabah"
+  },
+  {
+    "name": "WAI FM Bidayuh - bidayuh",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3",
+    "icon": "icons/wai_fm_bidayuh.webp",
+    "city": "bidayuh"
+  },
+  {
+    "name": "AFO Radio English - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/8150ezy4bshvv",
+    "icon": "icons/afo_radio_english.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Alam MayaFM - Malaysia",
+    "streamUrl": "http://192.99.8.192:3142/;",
+    "icon": "icons/alam_mayafm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Cats FM - Sarawak",
+    "streamUrl": "https://stream.rcs.revma.com/51qe53rv0y3vv.m4a",
+    "icon": "icons/default115.webp",
+    "city": "Sarawak"
+  },
+  {
+    "name": "Ceritera FM - Malaysia",
+    "streamUrl": "http://live.ceriterafm.my:8000/",
+    "icon": "icons/ceritera_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "KCFM Radio - Kuala Lumpur",
+    "streamUrl": "http://www.kcfm.org:8000/stream",
+    "icon": "icons/default89.webp",
+    "city": "Kuala Lumpur"
+  },
+  {
+    "name": "Kool FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8",
+    "icon": "icons/default76.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "MIB radio - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/bm557kzmr18uv",
+    "icon": "icons/default111.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Music Vault FM - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/zqxbxkviipcvv",
+    "icon": "icons/music_vault_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Raaga - Malaysia",
+    "streamUrl": "https://n06.rcs.revma.com/1ut6qwtbv4uvv",
+    "icon": "icons/default87.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Annur - Malaysia",
+    "streamUrl": "https://listen.radioannurmainj.my/proxy/radioannur/stream",
+    "icon": "icons/radio_annur.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Klate Kito - Malaysia",
+    "streamUrl": "http://s6.voscast.com:9748/",
+    "icon": "icons/radio_klate_kito.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Sabah Vfm 92.7 - Sabah",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac",
+    "icon": "icons/default95.webp",
+    "city": "Sabah"
+  },
+  {
+    "name": "Sandakan FM - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC",
+    "icon": "icons/sandakan_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Stay.FM - Malaysia",
+    "streamUrl": "https://stayfm.com:8443/archive",
+    "icon": "icons/stay_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Traxx FM - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC",
+    "icon": "icons/default82.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Wadah FM - Malaysia",
+    "streamUrl": "https://19183.live.streamtheworld.com/WARNA942FMAAC.aac",
+    "icon": "icons/default72.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Zayan - Malaysia",
+    "streamUrl": "https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8",
+    "icon": "icons/default114.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Amboi FM - Malaysia",
+    "streamUrl": "http://amboifm.iradio.work:8000/stream",
+    "icon": "icons/amboi_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "ANAstation - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/tf79rp6qg48uv",
+    "icon": "icons/default82.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Asyik FM - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3",
+    "icon": "icons/asyik_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Bapakku FM - Malaysia",
+    "streamUrl": "https://servidor30-2.brlogic.com:7048/live",
+    "icon": "icons/bapakku_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "FAKHRULNOIR FM - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/z53ycf1iwhnvv",
+    "icon": "icons/fakhrulnoir_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Gempak 3GFM - Malaysia",
+    "streamUrl": "http://167.114.131.90:5232/?.mp3audio.mp3",
+    "icon": "icons/gempak_3gfm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "My Kampus Radio - Malaysia",
+    "streamUrl": "https://usa10.fastcast4u.com/voicespl",
+    "icon": "icons/my_kampus_radio.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Nasyid FM - Malaysia",
+    "streamUrl": "http://stereo.nasyidfm.com:8000/stream.nsv",
+    "icon": "icons/nasyid_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "PBN Radio Nurani - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/2uyfsr25sm0uv",
+    "icon": "icons/default88.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Raaga FM 90's Hits - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/1ut6qwtbv4uvv/hls.m3u8",
+    "icon": "icons/default98.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Klasik (Klasik Nasional) - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC",
+    "icon": "icons/default110.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Klatekita - Malaysia",
+    "streamUrl": "http://s6.voscast.com:9748/stream.nsv",
+    "icon": "icons/radio_klatekita.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio KPKT - Malaysia",
+    "streamUrl": "http://listen.kpkt.gov.my:8000/stream",
+    "icon": "icons/radio_kpkt.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "TMM2 FM - Malaysia",
+    "streamUrl": "https://stream.zeno.fm/mq0pxfsf0chvv",
+    "icon": "icons/default111.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Alam Seni FM - Malaysia",
+    "streamUrl": "http://s1.cmesolution.my:6178/stream.mp3",
+    "icon": "icons/alam_seni_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Delima FM - Malaysia",
+    "streamUrl": "http://167.114.131.90:5610/;",
+    "icon": "icons/delima_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Dunia Muzik FM - Malaysia",
+    "streamUrl": "http://185.109.169.80:8009/stream",
+    "icon": "icons/default89.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Gold - Malaysia",
+    "streamUrl": "https://ss1.audiorama.com.mx:6584/https://radiomalaysia.net/gold-fm.html",
+    "icon": "icons/default112.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "GOXUAN - Malaysia",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAKITAAAC.aac",
+    "icon": "icons/goxuan.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Impian FM - Malaysia",
+    "streamUrl": "http://167.114.131.90:6156/stream/1/",
+    "icon": "icons/default79.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Keningau FM - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3",
+    "icon": "icons/default91.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Langkawi FM - Malaysia",
+    "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3",
+    "icon": "icons/default97.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Mix2MaxFm - Malaysia",
+    "streamUrl": "https://cast3.my-control-panel.com/proxy/mix2maxfm/live",
+    "icon": "icons/mix2maxfm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Nasheed FM - Malaysia",
+    "streamUrl": "http://stereo.nasyidfm.com:8000/",
+    "icon": "icons/nasheed_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Syok Classic Rock - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8",
+    "icon": "icons/syok_classic_rock.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "CeriaFM - Malaysia",
+    "streamUrl": "http://ceriafm.iradio.work:8080/stream.nsv",
+    "icon": "icons/ceriafm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Cyber Station - Malaysia",
+    "streamUrl": "http://167.114.131.90/proxy/cyberstation?mp=/stream",
+    "icon": "icons/cyber_station.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Manis FM - Malaysia",
+    "streamUrl": "https://stream.rcs.revma.com/nzgauqq1v7zuv",
+    "icon": "icons/manis_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Pine Net - Malaysia",
+    "streamUrl": "http://167.114.131.90:5744/stream",
+    "icon": "icons/pine_net.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Iras FM - Malaysia",
+    "streamUrl": "http://167.114.131.90:5300/stream",
+    "icon": "icons/radio_iras_fm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio Maya Online - Malaysia",
+    "streamUrl": "http://s1.cmesolution.my:5266/",
+    "icon": "icons/default77.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Radio ROCFM - Malaysia",
+    "streamUrl": "http://cloud.tujuh.my:8000/stream",
+    "icon": "icons/radio_rocfm.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Rentak Pelangi Muzik FM - Malaysia",
+    "streamUrl": "http://stream.tujuh.my:8006/stream",
+    "icon": "icons/default93.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "Rentak Pelangi MuzikFM - Malaysia",
+    "streamUrl": "http://stream.tujuh.my/proxy/rpmfm/stream",
+    "icon": "icons/default76.webp",
+    "city": "Malaysia"
+  },
+  {
+    "name": "SkyChatzFM - Johor Bahru",
+    "streamUrl": "http://java.skychatz.org:8080/;stream/1",
+    "icon": "icons/default89.webp",
+    "city": "Johor Bahru"
+  },
+  {
+    "name": "suara rakyat fm - Malaysia",
+    "streamUrl": "http://s9.voscast.com:7670/",
+    "icon": "icons/suara_rakyat_fm.webp",
+    "city": "Malaysia"
+  }
+]
